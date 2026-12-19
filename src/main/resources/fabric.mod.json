@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "royoptimizer",
+	"version": "${version}",
+	"name": "Roy Optimizer",
+	"description": "Removes laggy explosion and smoke particles for smoother crystal PvP. Visual only, no gameplay changes.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/royoptimizer/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.royopt.client.RoyOptimizerClient"]
+	},
+	"mixins": [
+		{
+			"config": "royoptimizer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
